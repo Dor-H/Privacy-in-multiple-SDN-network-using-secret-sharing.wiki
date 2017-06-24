@@ -13,3 +13,7 @@
 ### 16.3.17 - Meeting with Dr. Shimrit Tzur-David 
 
 ### 27.4.17 - Meeting with Dr. Shimrit Tzur-David 
+
+### 10.5.17 - Construct Report
+
+### 24.6.17 - Final Report
